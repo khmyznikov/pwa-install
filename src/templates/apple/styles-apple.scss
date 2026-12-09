@@ -83,6 +83,7 @@
 
                 padding: 0px;
                 border-radius: 50%;
+                corner-shape: round;
 
                 opacity: .5;
                 outline: none;
@@ -375,7 +376,7 @@
                         height: 50px;
                         align-items: center;
 
-                        border-radius: 6px;
+                        border-radius: calc(6px * var(--superellipse, 1));
 
                         #pwa-share, #pwa-add, #pwa-copy-document, #pwa-safari, #safari-dots, #safari-chevron, #safari-menu, #safari-ya{
                             margin: 0 auto;
@@ -485,6 +486,14 @@
         }
 
         &.aqua{
+            --superellipse: 1;
+            @supports (corner-shape: superellipse(2)) {
+                --superellipse: 2.32;
+                &, *{
+                    corner-shape: superellipse(var(--superellipse));
+                }
+            }
+
             --border-bottom-color: rgb(95 95 95 / 30%);
             --divider-buttons-color: #85858580;
             --background-color: rgba(255, 255, 255, 0.5);
@@ -497,7 +506,7 @@
             border: 1px solid rgb(var(--base-color) / 50%);
 
             
-            border-radius: 35px;
+            border-radius: calc(35px * var(--superellipse));
             grid-template-columns: 100px 1fr;
 
             background: color-mix(in srgb, var(--tint-color) 20%, rgb(var(--base-color) / 70%) 80%);
@@ -521,7 +530,7 @@
                 margin-left: 26px;
 
                 .icon-image{
-                    border-radius: 14px;
+                    border-radius: calc(14px * var(--superellipse));
                     width: 60px;
                     height: 60px;
                     margin-left: 0px;
@@ -533,15 +542,10 @@
                 height: 48px;
                 
                 &.install{
-                    border-radius: 18px;
-
                     .button-text>svg{
                         width: 22px;
                     }
 
-                }
-                &.gallery{
-                    border-radius: 50%;
                 }
 
                 &.gallery + .install::before{
@@ -561,7 +565,7 @@
             .action-buttons{
                 margin: 16px;
                 flex-direction: column;
-                border-radius: 26px;
+                border-radius: calc(26px * var(--superellipse));
                 overflow: hidden;
                 padding: 0;
                 .button-text{
@@ -606,6 +610,9 @@
 
             &.apple-mobile{
                  &.how-to{
+                    .action-buttons{
+                        corner-shape: round;
+                    }
                     .dialog-button.button.gallery{
                         height: 0;
                         opacity: 0;
@@ -618,9 +625,13 @@
                     .install{
                         border-top-left-radius: 26px;
                         border-top-right-radius: 26px;
+                        corner-shape: round;
                     }
                 }
                 &.gallery{
+                    .action-buttons{
+                        corner-shape: round;
+                    }
                     .dialog-button.button.install{
                         height: 0;
                         opacity: 0;
@@ -633,11 +644,13 @@
                     .dialog-button.button.gallery{
                         border-bottom-left-radius: 26px;
                         border-bottom-right-radius: 26px;
+                        corner-shape: round;
                     }
                 }
                 .how-to-body .how-to-description .description-step{
                     .svg-wrap{
                         border-radius: 50%;
+                        corner-shape: round;
                         width: 60px;
                         height: 60px;
                         background-color: color-mix(in srgb, var(--tint-color) 20%, color-mix(in srgb, var(--text-color-normal) 10%, transparent) 50%);
@@ -725,7 +738,7 @@
                     font-size: 13px;
                     font-weight: 400;
                     padding: 6px 10px;
-                    border-radius: 6px;
+                    border-radius: calc(6px * var(--superellipse, 1));
                     height: unset;
                     min-height: 30px;
                     line-height: 18px;
@@ -803,7 +816,7 @@
 
                 .icon {
                     .icon-image{
-                        border-radius: 14px;
+                        border-radius: calc(14px * var(--superellipse));
                     }
                 }
 
@@ -819,8 +832,8 @@
                     }
 
                     &:last-child{
-                        border-bottom-left-radius: 14px;
-                        border-bottom-right-radius: 14px;
+                        border-bottom-left-radius: calc(14px * var(--superellipse));
+                        border-bottom-right-radius: calc(14px * var(--superellipse));
                     }
                 }
 
@@ -835,15 +848,15 @@
                 }
 
                 &.aqua27{ 
-                    border-radius: 22px;
+                    border-radius: calc(22px * var(--superellipse));
 
                     .action-buttons{
                         .button:active{
                             background: color-mix(in srgb, var(--tint-color) 20%, color-mix(in srgb, var(--text-color-normal) 10%, transparent) 50%);
                         }
                         &:last-child{
-                            border-bottom-left-radius: 10px;
-                            border-bottom-right-radius: 10px;
+                            border-bottom-left-radius: calc(10px * var(--superellipse));
+                            border-bottom-right-radius: calc(10px * var(--superellipse));
                         }
                     }
                 }
