@@ -33,7 +33,8 @@
     "sk",
     "ca-ES",
     "he",
-    "th"
+    "th",
+    "ka"
   ],
   "tsConfig": "tsconfig.json",
   "output": {

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+<file target-language="ka" source-language="en" original="lit-localize-inputs" datatype="plaintext">
+<body>
+<trans-unit id="se740f75b95a51807">
+  <source>Add it to your Dock for extensive experience and easy access.</source>
+  <target>დაამატეთ Dock-ში, რომ სწრაფად გახსნათ და ყველა ფუნქციით ისარგებლოთ.</target>
+</trans-unit>
+<trans-unit id="s182ab2d6c997515f">
+  <source>Add it to your Home Screen for extensive experience and easy access.</source>
+  <target>დაამატეთ მთავარ ეკრანზე, რომ სწრაფად გახსნათ და ყველა ფუნქციით ისარგებლოთ.</target>
+</trans-unit>
+<trans-unit id="sd18a5b85f599ff3c">
+  <source>Open Copied Link in Safari</source>
+  <target>გახსენით დაკოპირებული ბმული Safari-ში</target>
+</trans-unit>
+<trans-unit id="se72fc3a84f9b51c3">
+  <source>Tap here to Copy App Link</source>
+  <target>აპის ბმულის დასაკოპირებლად შეეხეთ აქ</target>
+</trans-unit>
+<trans-unit id="s4c3161035f3a1413">
+  <source>Press Menu</source>
+  <target>გახსენით მენიუ</target>
+</trans-unit>
+<trans-unit id="s6d14a4f70ba4e3cf">
+  <source>Press Menu if no Share icon</source>
+  <target>თუ გაზიარების ხატულა არ ჩანს, გახსენით მენიუ</target>
+</trans-unit>
+<trans-unit id="s224cbcec014ef6b5">
+  <source>Press Share in Navigation bar</source>
+  <target>ნავიგაციის ზოლში აირჩიეთ „გაზიარება“</target>
+</trans-unit>
+<trans-unit id="s233af3b7eb5e0364">
+  <source>Add to Home</source>
+  <target>მთავარ ეკრანზე დამატება</target>
+</trans-unit>
+<trans-unit id="sfb78526365796a41">
+  <source>Press "View More" in Share menu</source>
+  <target>გაზიარების მენიუში აირჩიეთ „მეტის ნახვა“</target>
+</trans-unit>
+<trans-unit id="sa2d71bfd9525168d">
+  <source>Press "Add to Dock"</source>
+  <target>აირჩიეთ „Dock-ში დამატება“</target>
+</trans-unit>
+<trans-unit id="s9c63a79ffcc2a3a3">
+  <source>Press "Add to Home Screen"</source>
+  <target>აირჩიეთ „მთავარ ეკრანზე დამატება“</target>
+</trans-unit>
+<trans-unit id="sc16e00a7a8b2fde2">
+  <source>Back</source>
+  <target>უკან</target>
+</trans-unit>
+<trans-unit id="s681e399d63311fba">
+  <source>Show Gallery</source>
+  <target>გალერეის ნახვა</target>
+</trans-unit>
+<trans-unit id="s922329d6f6213590">
+  <source>Add to Dock</source>
+  <target>Dock-ში დამატება</target>
+</trans-unit>
+<trans-unit id="scdaf4bbff76674c8">
+  <source>Add to Home Screen</source>
+  <target>მთავარ ეკრანზე დამატება</target>
+</trans-unit>
+<trans-unit id="s6196153c4b0c1ea0">
+  <source>Install</source>
+  <target>დაყენება</target>
+</trans-unit>
+<trans-unit id="sb527eca1c1d7e7be">
+  <source>Open the in-app browser menu</source>
+  <target>გახსენით აპში ჩაშენებული ბრაუზერის მენიუ</target>
+</trans-unit>
+<trans-unit id="s633502f7cff4f847">
+  <source>Open your browser menu</source>
+  <target>გახსენით ბრაუზერის მენიუ</target>
+</trans-unit>
+<trans-unit id="s05b70c60d4ea8317">
+  <source>Tap "Open in..." Browser</source>
+  <target>აირჩიეთ „ბრაუზერში გახსნა…“</target>
+</trans-unit>
+<trans-unit id="s4e1e10a6ca408245">
+  <source>Tap "Add to Home screen"</source>
+  <target>აირჩიეთ „მთავარ ეკრანზე დამატება“</target>
+</trans-unit>
+<trans-unit id="sfea652f6580ff086">
+  <source>This site has app functionality.</source>
+  <target>ამ საიტის გამოყენება აპის სახითაც შეგიძლიათ.</target>
+</trans-unit>
+<trans-unit id="sfa6c42cdf48d93d2">
+  <source>But this browser doesn't support it. Open the link in a standalone browser to continue.</source>
+  <target>ამ ბრაუზერს ეს ფუნქცია არ აქვს. გასაგრძელებლად გახსენით ბმული ცალკე ბრაუზერში.</target>
+</trans-unit>
+<trans-unit id="sba52286c21552a4e">
+  <source>Install it on your device for extensive experience and easy access.</source>
+  <target>დააყენეთ თქვენს მოწყობილობაზე, რომ სწრაფად გახსნათ და ყველა ფუნქციით ისარგებლოთ.</target>
+</trans-unit>
+<trans-unit id="sa5ef80b4bb9b39f8">
+  <source>Less</source>
+  <target>ნაკლები</target>
+</trans-unit>
+<trans-unit id="s37a9e8aec5713460">
+  <source>More</source>
+  <target>მეტი</target>
+</trans-unit>
+</body>
+</file>
+</xliff>
