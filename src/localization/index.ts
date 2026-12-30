@@ -36,6 +36,7 @@ import * as sk from "./locales/sk";
 import * as caEs from "./locales/ca-ES";
 import * as he from "./locales/he";
 import * as th from "./locales/th";
+import * as ka from "./locales/ka";
 
 const localizedTemplates = new Map([
   ['ar', ar],
@@ -69,7 +70,8 @@ const localizedTemplates = new Map([
   ['sk', sk],
   ['ca-ES', caEs],
   ['he', he],
-  ['th', th]
+  ['th', th],
+  ['ka', ka]
 ])
 
 export const { getLocale, setLocale } = configureLocalization({
